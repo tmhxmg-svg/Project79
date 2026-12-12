@@ -1,0 +1,5 @@
+"# Guessing Game Project" 
+"" 
+"Generated on: " 
+"" 
+"Number of lines in guessinggame.sh: " 
